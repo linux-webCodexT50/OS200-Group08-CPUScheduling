@@ -1,0 +1,7 @@
+pid,arrival_time,burst_time
+P1,0,12
+P2,0,2
+P3,0,1
+P4,20,4
+P5,21,2
+P6,21,6
